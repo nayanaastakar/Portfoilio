@@ -1,39 +1,86 @@
 {% extends "base.html" %}
 {% load static %}
-{% block title %} Nayana R A |  About {% endblock %}
+{% block title %} Nayana R A | About {% endblock %}
 {% block content %}
-
 
   <main class="container inner">
     <h1 class="pagetitle">About Me</h1>
-    <p class="muted big">
-      I am an M.Tech graduating student in Software Engineering with a strong foundation in Python, SQL, and modern web technologies. Through academic projects and hands-on development experience, I have built responsive and scalable applications while focusing on clean architecture and user-centric design. I am eager to contribute to collaborative software teams and continuously expand my technical expertise by working on real-world challenges.
-<br><br>
+    <p class="muted big" style="line-height: 1.8; margin-bottom: 24px;">
+      I am <strong>Nayana R. A.</strong>, a passionate and enthusiastic Computer Science postgraduate currently pursuing my <strong>Master of Technology (M.Tech) in Software Engineering at RV College of Engineering (RVCE), Bengaluru</strong> (CGPA: <strong>9.24</strong>).
+      <br><br>
+      I hold a Bachelor of Engineering (B.E.) in Computer Science and Engineering from NIE Institute of Technology (CGPA: <strong>9.09</strong>), with a proven academic record and practical exposure to modern software engineering, data analytics, artificial intelligence, and cloud-native systems.
+      <br><br>
+      I enjoy transforming complex real-world problems into elegant, production-grade solutions. With hands-on experience in <strong>Python, SQL, MySQL, Django, JavaScript, Docker, Kubernetes, Helm, Trivy, and Power BI</strong>, my goal is to build secure, scalable, and high-impact technology systems while growing as a versatile software engineer.
     </p>
-    <div class="cards">
+
+    <!-- Career Objective Card -->
+    <div class="card" style="margin-bottom: 24px; border-left: 4px solid var(--text-primary);">
+      <h3 style="margin-bottom: 10px;">🎯 Career Objective</h3>
+      <p class="muted" style="line-height: 1.7;">
+        To build a rewarding career in the technology industry by applying my technical knowledge, analytical thinking, and problem-solving abilities to real-world challenges. I aspire to contribute to innovative projects, continuously master emerging technologies, and develop scalable and meaningful software solutions.
+      </p>
+    </div>
+
+    <div class="cards" style="margin-bottom: 24px;">
+      <!-- Areas of Interest -->
       <div class="card">
-        <h3>What I Do</h3>
+        <h3>💡 Areas of Interest</h3>
         <ul class="list">
-          <li>Build responsive and accessible user interfaces using semantic HTML and modern CSS</li>
-          <li>Develop interactive front-end features with JavaScript (ES6)</li>
-          <li>Implement backend logic and web applications using Python and Django</li>
-          <li>Design and manage structured databases using SQL</li>
-          <li>Write clean, maintainable, and scalable code following best practices</li>
+          <li>Software Engineering & System Architecture</li>
+          <li>Data Analytics & Business Intelligence</li>
+          <li>Artificial Intelligence & Machine Learning</li>
+          <li>Cloud Computing & DevOps (Docker, Kubernetes)</li>
+          <li>Cybersecurity & DevSecOps Workflows</li>
+          <li>Full Stack Web Application Development</li>
+          <li>Problem Solving & Data Structures</li>
         </ul>
       </div>
+
+      <!-- Experience & Training -->
       <div class="card">
-        <h3>Tools</h3>
+        <h3>💼 Professional Experience & Training</h3>
+        <div style="margin-bottom: 16px;">
+          <h4 style="color: var(--text-primary); font-size: 16px;">Web Technology Intern</h4>
+          <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 4px;"><strong>Robowaves, Bengaluru</strong></p>
+          <ul class="list" style="margin-top: 4px;">
+            <li>Gained practical exposure to web development with HTML, CSS, and JavaScript.</li>
+            <li>Developed foundational frontend development skills and modular UI components.</li>
+          </ul>
+        </div>
+        <div>
+          <h4 style="color: var(--text-primary); font-size: 16px;">Python Full Stack Development Training</h4>
+          <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 4px;"><strong>PySpiders, Bengaluru</strong> · Feb 2025 – Oct 2025</p>
+          <ul class="list" style="margin-top: 4px;">
+            <li>Completed comprehensive hands-on exposure to Python, Django, database operations, and application lifecycle.</li>
+            <li>Strengthened clean code principles, debugging, and data structure implementations.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Personal Strengths & Languages -->
+    <div class="cards">
+      <div class="card">
+        <h3>🌟 Personal Strengths</h3>
         <ul class="chips">
-          <li>HTML5</li>
-          <li>CSS3</li>
-          <li>JavaScript (ES6)</li>
-          <li>Python</li>
-          <li>Django</li>
-          <li>SQL</li>
-          <li>Git & GitHub</li>
+          <li>Quick Learner</li>
+          <li>Analytical & Logical Thinking</li>
+          <li>Complex Problem-Solving</li>
+          <li>Adaptability</li>
+          <li>Team Collaboration</li>
+          <li>Continuous Learning</li>
+          <li>Self-Motivated & Goal-Oriented</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>🌐 Languages</h3>
+        <ul class="list">
+          <li><strong>English</strong> – Fluent (Professional Working Proficiency)</li>
+          <li><strong>Kannada</strong> – Fluent (Native)</li>
+          <li><strong>Hindi</strong> – Conversational</li>
         </ul>
       </div>
     </div>
   </main>
 {% endblock %}
-  

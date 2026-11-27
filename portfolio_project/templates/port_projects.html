@@ -1,54 +1,52 @@
 {% extends "base.html" %}
 {% load static %}
+{% block title %} Nayana R A | Projects {% endblock %}
 
 {% block content %}
 
 <section class="section">
+  <div class="container">
+    <h1 class="pagetitle">Featured Projects</h1>
+    <p class="muted" style="margin-bottom: 30px; font-size: 16px;">
+      Explore real-world software engineering, AI/ML analytics, computer vision, and cloud-native DevSecOps projects with full source code available on GitHub.
+    </p>
 
-<div class="container">
-
-
-
-<div class="projects-grid">
-
-{% for project in projects %}
-<div class="project-card">
-    {% if project.image %}
-    <img src="{{ project.image.url }}" alt="{{ project.title }}">
-    {% endif %}
-    
-    <div class="project-content">
-        <h3>{{ project.title }}</h3>
+    <div class="projects-grid">
+      {% for project in projects %}
+      <div class="project-card">
+        {% if project.image %}
+        <img src="{{ project.image.url }}" alt="{{ project.title }}">
+        {% endif %}
         
-        <p>{{ project.description }}</p>
-        
-        {% if project.get_technologies %}
-        <div class="tags">
+        <div class="project-content">
+          <h3>{{ project.title }}</h3>
+          
+          <p>{{ project.description }}</p>
+          
+          {% if project.get_technologies %}
+          <div class="tags">
             {% for tech in project.get_technologies %}
             <span>{{ tech }}</span>
             {% endfor %}
-        </div>
-        {% endif %}
-        
-        <div class="project-links">
+          </div>
+          {% endif %}
+          
+          <div class="project-links">
             {% if project.live_demo_url %}
-            <a href="{{ project.live_demo_url }}" target="_blank" class="demo-btn">Live Demo</a>
+            <a href="{{ project.live_demo_url }}" target="_blank" class="demo-btn" rel="noopener">Live Demo</a>
             {% endif %}
             
-            <a href="{{ project.github_url }}" target="_blank" class="github-btn">
-                GitHub →
+            <a href="{{ project.github_url }}" target="_blank" class="github-btn" rel="noopener">
+              View on GitHub →
             </a>
+          </div>
         </div>
+      </div>
+      {% empty %}
+      <p style="grid-column: 1/-1; text-align: center; color: #aaa;">No projects yet.</p>
+      {% endfor %}
     </div>
-</div>
-{% empty %}
-<p style="grid-column: 1/-1; text-align: center; color: #aaa;">No projects yet.</p>
-{% endfor %}
-
-</div>
-
-</div>
-
+  </div>
 </section>
 
 {% endblock %}
